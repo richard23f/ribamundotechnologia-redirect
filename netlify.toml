@@ -1,0 +1,23 @@
+[[redirects]]
+  from = "https://ribamundotechnologia.es/*"
+  to = "https://www.ribamundotecnologia.es/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://ribamundotechnologia.es/*"
+  to = "https://www.ribamundotecnologia.es/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.ribamundotechnologia.es/*"
+  to = "https://www.ribamundotecnologia.es/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.ribamundotechnologia.es/*"
+  to = "https://www.ribamundotecnologia.es/:splat"
+  status = 301
+  force = true

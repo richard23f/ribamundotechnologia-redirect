@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "ribamundotechnologia.es" }],
+      "destination": "https://www.ribamundotecnologia.es/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.ribamundotechnologia.es" }],
+      "destination": "https://www.ribamundotecnologia.es/:path*",
+      "permanent": true
+    }
+  ]
+}
